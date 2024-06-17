@@ -11,10 +11,11 @@ To release a new version of OSGiViz, the bundle and package versions of the Java
 - after the sucessfull update, on the master run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z+1.qualifier"` and push that to origin.
 
 # JavaScript/TypeScript Code
+- update the [version of the extension](https://github.com/kieler/osgiviz/blob/master/extension/osgiviz/package.json#L5) to `x.y.z` and commit the change
 - copy the language server from the Java/Xtend step to the `extension/osgiviz/server/` folder and build the extension locally with `yarn && yarn package`
 - test if the built `osgiviz-x.y.z.vsix` can be installed in VS Code and works as intended
 - publish the VS Code extension to the marketplaces via `yarn distribute` *May require PATs. TODO: let this be executed by GH Actions as well.*
-- after release, update the [version of the extension](https://github.com/kieler/osgiviz/blob/master/extension/osgiviz/package.json#L5) on the main to x.y.z as well.
+- after release, update the version of the extension on the main to x.y.z as well.
 
 # General Finalization
 - afterwards, create a tag with `git tag vx.y.z`, and push the new commits and tag to the remote.
