@@ -4,7 +4,7 @@ To release a new version of OSGiViz, the bundle and package versions of the Java
 - check out the version that should be the new release on a new local branch named `releases-YYYY-MM-x.y.z`.
 
 # Java/Xtend Code
-- run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z.vyyyymmdd"` in `build/` and commit that change
+- run `mvn org.eclipse.tycho:tycho-versions-plugin:2.7.3:set-version -DnewVersion="x.y.z.vyyyymmdd"` in `build/` and commit that change
 - update the [update site](https://github.com/kieler/osgiviz/blob/master/build/de.cau.cs.kieler.osgiviz.repository/siteTemplate/index.html) to reflect the release and commit the changes
 - *(TODO: automate this via GH Actions as well)* locally build the generator, language server, and repository via Maven and test them. Remember to add these artifacts to the final release.
 - Upload release update site to https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/openkieler/release_osgiviz_x.y.z/
