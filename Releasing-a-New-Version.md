@@ -8,7 +8,7 @@ To release a new version of OSGiViz, the bundle and package versions of the Java
 - update the [update site](https://github.com/kieler/osgiviz/blob/master/build/de.cau.cs.kieler.osgiviz.repository/siteTemplate/index.html) to reflect the release and commit the changes
 - *(TODO: automate this via GH Actions as well)* locally build the generator, language server, and repository via Maven and test them. Remember to add these artifacts to the final release.
 - Upload release update site to https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/openkieler/release_osgiviz_x.y.z/
-- after the sucessfull update, on the master run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z+1.qualifier"` and push that to origin.
+- after the sucessfull update, on the master run `mvn org.eclipse.tycho:tycho-versions-plugin:2.7.3:set-version -DnewVersion="x.y.z+1.qualifier"` and push that to origin.
 
 # JavaScript/TypeScript Code
 - update the [version of the extension](https://github.com/kieler/osgiviz/blob/master/extension/osgiviz/package.json#L5) to `x.y.z` and commit the change
